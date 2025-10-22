@@ -119,6 +119,7 @@ assert practical_similarity_search == effective_computability
 ```
 
 ### **Why This Was "Accidental"**
+
 ```python
 class ResearchJourney:
     def initial_goal(self):
