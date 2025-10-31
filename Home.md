@@ -171,7 +171,7 @@ We welcome contributions to advance semantic document intelligence! Areas of int
 - **Mathematical Foundations:**
   - [A.01 HLLSets and similarity metrics](wiki/A.01-HLLSets-and-similarity-metrics)
   - [A.02 Unified Framework for HLLSets](wiki/A.02-Unified-Framework-for-HLLSets)
-  - [A.03 SGS_ai Kinematics Quantum Enhancements](wiki/A.03-SGS_ai-Kinematics-Quantum-Enhancments)
+  - [A.03 SGS_ai Kinematics Quantum Enhancements](wiki/A.03-SGS_ai-Kinematics-Quantum-Enhancements)
   - [A.04 HLLSet cohomology ambiguity](wiki/A.04-HLLSet-cohomology-ambiguity)
   - [A.05 HLLSet Cortex as Git Category](wiki/A.05-HLLSet-Cortex-as-Git-Category)
   - [A.07 Similarity Search](wiki/A.07-Similarity-Search)
