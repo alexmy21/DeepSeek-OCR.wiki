@@ -169,7 +169,7 @@ We welcome contributions to advance semantic document intelligence! Areas of int
 - API Reference(work in progress)
 - Performance Benchmarks(work in progress)
 - **Mathematical Foundations:**
-  - [A.01 HLLSets and similarity metrics](wiki/A.01-HLLSets-and-similarity-metrics.md)
+  - [A.01 HLLSets and similarity metrics](wiki/A.01-HLLSets-and-similarity-metrics)
   - [A.02 Unified Framework for HLLSets](wiki/A.02-Unified-Framework-for-HLLSets)
   - [A.03 SGS_ai Kinematics Quantum Enhancements](wiki/A.03-SGS_ai-Kinematics-Quantum-Enhancments.md)
   - [A.04 HLLSet cohomology ambiguity](wiki/A.04-HLLSet-cohomology-ambiguity)
