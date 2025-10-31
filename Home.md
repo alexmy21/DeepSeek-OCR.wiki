@@ -163,12 +163,18 @@ We welcome contributions to advance semantic document intelligence! Areas of int
 
 ## 📚 Learn More
 
-### Documentation
+### Documentation 
 
-- [Technical Architecture](architecture.md)
-- [API Reference](api.md)
-- [Performance Benchmarks](benchmarks.md)
-- [Mathematical Foundations](math-foundations.md)
+- Technical Architecture (work in progress)
+- API Reference(work in progress)
+- Performance Benchmarks(work in progress)
+- **Mathematical Foundations:**
+  - [A.01-HLLSets-and-similarity-metrics](A.01-HLLSets-and-similarity-metrics.md)
+  - [A.02-Unified-Framework-for HLLSets](A.02-Unified-Framework-for HLLSets.md)
+  - [A.03-SGS_ai-Kinematics-Quantum-Enhancements](A.03-SGS_ai-Kinematics-Quantum-Enhancments.md)
+  - [A.04-HLLSet cohomology ambiguity](A.04-HLLSet cohomology ambiguity.md)
+  - [A.05-HLLSet Cortex as Git Category](A.05-HLLSet Cortex as Git Category.md)
+  - [A.07-Similarity Search](A.07-Similarity Search.md)
 
 ### Examples
 
