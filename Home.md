@@ -170,11 +170,11 @@ We welcome contributions to advance semantic document intelligence! Areas of int
 - Performance Benchmarks(work in progress)
 - **Mathematical Foundations:**
   - [A.01 HLLSets and similarity metrics](wiki/A.01-HLLSets-and-similarity-metrics.md)
-  - [A.02 Unified Framework for HLLSets](wiki/A.02-Unified-Framework-for-HLLSets.md)
+  - [A.02 Unified Framework for HLLSets](wiki/A.02-Unified-Framework-for-HLLSets)
   - [A.03 SGS_ai Kinematics Quantum Enhancements](wiki/A.03-SGS_ai-Kinematics-Quantum-Enhancments.md)
-  - [A.04 HLLSet cohomology ambiguity](wiki/A.04-HLLSet-cohomology-ambiguity.md)
-  - [A.05 HLLSet Cortex as Git Category](wiki/A.05-HLLSet-Cortex-as-Git-Category.md)
-  - [A.07 Similarity Search](wiki/A.07-Similarity-Search.md)
+  - [A.04 HLLSet cohomology ambiguity](wiki/A.04-HLLSet-cohomology-ambiguity)
+  - [A.05 HLLSet Cortex as Git Category](wiki/A.05-HLLSet-Cortex-as-Git-Category)
+  - [A.07 Similarity Search](wiki/A.07-Similarity-Search)
 
 ### Examples
 
