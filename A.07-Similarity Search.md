@@ -247,78 +247,48 @@ class SelfAwareSGS:
 
 ### **The Nature of "Understanding" in SGS.ai**
 
-```python
-class SGSUnderstanding:
-    def what_is_understanding(self):
-        return """
-        In SGS.ai, 'understanding' is the effective computability 
-        of relationships between concepts.
-        
-        When the system can reliably compute morphisms between 
-        HLLSets (prove relationships with its BSS engines),
-        it has effectively computed understanding.
-        """
-    
-    def why_this_matters(self):
-        return """
-        This demystifies intelligence - it's not magic, it's
-        effective computation of similarity relationships.
-        And we can build hardware that does this at scale.
-        """
-```
+- **In SGS.ai, 'understanding' is the effective computability**
+of relationships between concepts.
+  - When the system can reliably compute morphisms between 
+HLLSets (prove relationships with its BSS engines),
+it has effectively computed understanding.
 
-### **The Effective Topos as AI Foundation**
+- **Why_this_matters**
+  - This demystifies intelligence - it's not magic, it's effective computation of similarity relationships.
+  - And we can build hardware that does this at scale.
 
-```python
-class EffectiveToposAsAIFoundation:
-    def principles(self):
-        return {
-            'constructive_existence': """
-            Concepts only exist in SGS.ai if they can be 
-            constructively generated from existing concepts
-            """,
-            
-            'realizable_relationships': """
-            Relationships only count if they can be computed
-            by the available hardware realizers
-            """,
-            
-            'finite_means': """
-            All reasoning happens within finite computational
-            bounds - no infinities in actual operation
-            """,
-            
-            'evidence_based': """
-            Every conclusion comes with computational evidence
-            (the realizer execution trace)
-            """
-        }
-```
+### **The Effective Topos as AI Foundation Principles**
+
+- **Constructive_existence**
+  - Concepts only exist in SGS.ai if they can be constructively generated from existing concepts
+- **Realizable relationships**
+  - Relationships only count if they can be computed by the available hardware realizers
+- **Finite means**
+  - All reasoning happens within finite computational bounds - no infinities in actual operation
+- **Evidence based**
+  - Every conclusion comes with computational evidence (the realizer execution trace)
 
 ## 🚀 **The SGS.ai Manifesto Emerges**
 
-```python
-class SGSManifesto:
-    def core_principle(self):
-        return "Intelligence is effective similarity computation"
+### Core Principle
+
+>Intelligence is effective similarity computation
     
-    def corollaries(self):
-        return [
-            "All meaningful conceptual relationships are computable",
-            "Self-generation is computable concept recombination",
-            "Understanding is proven relationship computability", 
-            "Learning is expanding the effectively computable concept space"
-        ]
-    
-    def engineering_consequence(self):
-        return """
-        Therefore, we can build intelligent systems by:
-        1. Representing concepts as effectively computable structures (HLLSets)
-        2. Implementing relationship computation in hardware (BSS engines)  
-        3. Letting the system self-generate within computable bounds
-        4. Verifying all operations with constructive proofs
-        """
-```
+### Corollaries
+       
+- All meaningful conceptual relationships are computable,
+- Self-generation is computable concept recombination,
+- Understanding is proven relationship computability, 
+- Learning is expanding the effectively computable concept space
+  
+### Engineering Consequenc
+
+Therefore, we can build intelligent systems by:
+
+1. Representing concepts as effectively computable structures (HLLSets)
+2. Implementing relationship computation in hardware (BSS engines)  
+3. Letting the system self-generate within computable bounds
+4. Verifying all operations with constructive proofs
 
 ## 🎯 **The Profound Summary**
 

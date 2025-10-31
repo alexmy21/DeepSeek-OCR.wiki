@@ -27,7 +27,9 @@ HyperLogLog Sets (HLLSets) represent a significant evolution of the HyperLogLog 
 
 ### 1.1 Key Innovations
 
-1. **Enhanced Register Structure**: HLLSets replace traditional HLL registers with bit-vectors that record all observed run-lengths of zeros, enabling:
+#### **1. Enhanced Register Structure** 
+
+HLLSets replace traditional HLL registers with bit-vectors that record all observed run-lengths of zeros, enabling:
 
 ```python
 Union(A, B) = A | B      # Bitwise OR
@@ -35,17 +37,31 @@ Intersect(A, B) = A & B  # Bitwise AND
 Difference(A, B) = A & ~B # Bitwise AND with complement
 ```
 
-2. **Dual Parameter System**: Enhanced HLLSets introduce both inclusion tolerance (τ) and exclusion intolerance (ρ) parameters, with the constraint 0 ≤ ρ < τ ≤ 1.
+#### **2. Dual Parameter System**
 
-3. **Directional Morphisms**: Morphisms become directional with precise existence conditions based on BSS_τ and BSS_ρ metrics.
+Enhanced HLLSets introduce both inclusion tolerance (τ) and exclusion intolerance (ρ) parameters, with the constraint
 
-4. **Kinematic Dynamics**: Temporal evolution of HLLSets modeled through state transition equations with predictive capabilities.
+```math
+0 ≤ ρ < τ ≤ 1
+```
 
-5. **Transfer Learning**: Structural invariance enables knowledge transfer across domains, tasks, and time periods.
+#### **3. Directional Morphisms**
 
-6. **Implicit Element Reference**: Elements exist through their hash collisions—a quantum-like duality where data is simultaneously present (as relational invariants) and absent (as explicit values).
+Morphisms become directional with precise existence conditions based on BSS_τ and BSS_ρ metrics.
 
-7. **Entanglement Graphs**: Cross-set correlations emerge naturally from register collisions, forming graphs where edges encode Jaccard-like similarity metrics.
+#### **4. Kinematic Dynamics**
+
+Temporal evolution of HLLSets modeled through state transition equations with predictive capabilities.
+
+**5. Transfer Learning**: Structural invariance enables knowledge transfer across domains, tasks, and time periods.
+
+#### **6. Implicit Element Reference**
+
+Elements exist through their hash collisions—a quantum-like duality where data is simultaneously present (as relational invariants) and absent (as explicit values).
+
+#### **7. Entanglement Graphs**
+
+Cross-set correlations emerge naturally from register collisions, forming graphs where edges encode Jaccard-like similarity metrics.
 
 HLLSets constitute a fundamental building block of the **World of Things (WOT)** framework—a relational ontology where meaning emerges from contextual entanglements rather than intrinsic properties.
 

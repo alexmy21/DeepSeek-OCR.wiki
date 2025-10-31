@@ -21,7 +21,7 @@
 
 ---
 
-## 🧮 1. Directional BSS Measures (from A.1)
+## 🧮 1. Directional BSS Measures
 
 ### 1.1 Inclusion
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 🔗 2. Category **HLL** 
+## 🔗 2. Category **HLL**
 
 ### 2.1 Objects
 
@@ -79,7 +79,7 @@ BSS_τ(A→C) ≥ \frac{BSS_τ(A→B) \cdot BSS_τ(B→C)}{\max(\tau_A,\tau_B,\t
 
 ---
 
-## 🌌 3. Universal HLLSet $⊤$ 
+## 🌌 3. Universal HLLSet $⊤$
 
 ### 3.1 Definition
 
@@ -109,7 +109,7 @@ BSS_τ(A→C) ≥ \frac{BSS_τ(A→B) \cdot BSS_τ(B→C)}{\max(\tau_A,\tau_B,\t
 
 ---
 
-## 🪄 4. Emergence of Classical Metrics (A.1 + A.2)
+## 🪄 4. Emergence of Classical Metrics
 
 | Metric | Emerges from BSS as… |
 |--------|----------------------|
@@ -190,7 +190,7 @@ graph LR
 
 ---
 
-## 🧠 8. Semantic Cortex Usage 
+## 🧠 8. Semantic Cortex Usage
 
 ```python
 def build_cortex(hll_sets):
@@ -238,5 +238,3 @@ Result is a **DAG** that SGS.ai traverses during self-upgrade to decide “where
 4. Xilinx. *UltraScale+ Libraries Guide*, UG974.
 
 ---
-
-**End of merged mega-spec** – ship it!

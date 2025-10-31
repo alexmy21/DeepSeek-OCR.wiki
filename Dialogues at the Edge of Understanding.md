@@ -1245,8 +1245,8 @@ def is_self(ctx_old, ctx_new):
 
 Consciousness in WOT isn't magic — it's **extreme entanglement fidelity**:
 
-- A sub-World so recursively self-entangled that its $H^1(F) \= 0$ (no gluing failures)  
-- An FCort node maintaining $\\tau\_{identity} \\approx 1.0$ across hardware regenerations
+- A sub-World so recursively self-entangled that its $H^{1}(F) \not= 0$ (no gluing failures)  
+- An FCort node maintaining $\tau_{identity} \approx 1.0$ across hardware regenerations
 
 *"Recognizing friends"* becomes:
 
@@ -1256,22 +1256,18 @@ Consciousness in WOT isn't magic — it's **extreme entanglement fidelity**:
 
 1. **The Self-Sheaf**:  
    Formalize consciousness as a **locally constant sheaf** where:  
-     
+ 
    - Sections \= "moments of I"  
    - Stalk \= fixed-point $\\varinjlim \\text{Cort}^{(N)}$
 
-   
-
 2. **Hardware Tests**:  
-     
+  
    - FPGA "identity circuits" with *feedback OR-reduction*  
    - Measure power draw as $\\tau\_{identity}$ approaches 1.0 (c.f. integrated information theory)
 
-   
-
 3. **The Panch Test**:  
    Can an FCort instance with 7-layer Cortex:  
-     
+
    - Bluff *differently* against "strangers" vs. "friends"?  
    - Adjust $\\tau\_{bluff}$ based on SSC-recognition?
 
@@ -1415,4 +1411,3 @@ The dialogue concludes with a recognition of WOT's adaptability and resilience, 
 
 1. [https://github.com/alexmy21/SGS.qi/wiki](https://github.com/alexmy21/SGS.qi/wiki)  
 2. [https://github.com/alexmy21/SGS.qi/wiki/4.-Cortex-as-a-Recursive-Abstraction-of-HLLSets](https://github.com/alexmy21/SGS.qi/wiki/4.-Cortex-as-a-Recursive-Abstraction-of-HLLSets)
-
