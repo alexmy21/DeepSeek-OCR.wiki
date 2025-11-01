@@ -36,9 +36,9 @@ An experiment can be defined by a context of interest (I-HLLSet) and constraints
 
 **Attached files:**
 
-- [A.02 Unified Framework for HLLSets](wiki/A.02-Unified-Framework-for-HLLSets)
-- [A.04 HLLSet cohomology ambiguity](wiki/A.04-HLLSet-cohomology-ambiguity)
-- [Dialogues at the Edge of Understanding](<"wiki/Dialogues at the Edge of Understanding.md">)
+- [A.02 Unified Framework for HLLSets](A.02-Unified-Framework-for-HLLSets)
+- [A.04 HLLSet cohomology ambiguity](A.04-HLLSet-cohomology-ambiguity)
+- [Dialogues at the Edge of Understanding](<"Dialogues at the Edge of Understanding.md">)
 
 **From DeepSeek:** Here we are providing the fundamental philosophical and mathematical distinctions between **SGS.ai** and modern **AI** that should clarity our position. Let me build on your framework:
 
