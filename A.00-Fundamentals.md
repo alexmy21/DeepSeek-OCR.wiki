@@ -1,30 +1,38 @@
 # Fundamentals
 
-This document is DeepSeek response on my prompt with attached files:
+## Introduction
+
+This document is based on DeepSeek response to my prompt with attached files:
 
 Based on the provided documents, I propose the following differentiation between SGS.ai and modern AI models:
 
-- **Differentiation**
+### **Differentiation**
 
-Token Representation:
-Modern AI: Tokens are explicit, while their context is implicit.
-SGS.ai: Context is explicit (represented as HLLSet), and tokens are implicit. Tokens can only be extracted through set operations, and even then, precise mapping is impossible, requiring ambiguity reduction algorithms.
+**Token Representation:**
 
-- **Measurement**
+- **Modern AI:** Tokens are explicit, while their context is implicit.
+
+- **SGS.ai:** Context is explicit (represented as HLLSet), and tokens are implicit. Tokens can only be extracted through set operations, and even then, precise mapping is impossible, requiring ambiguity reduction algorithms.
+
+### **Measurement**
 
 Token Correlation and Context Similarity:
-Modern AI: Correlation between tokens is defined by conditional probability (how often one token follows another), which is Bayesian. Context similarity is determined by averaging token-to-token correlations, sometimes with assumed probability distributions.
-SGS.ai: Similarity between implicit tokens is defined by Bell State Similarity (BSS) between contexts (HLLSets). Direct token matching is not possible; only their contexts can be matched.
 
-- **Experimentation**
+**Modern AI:** Correlation between tokens is defined by conditional probability (how often one token follows another), which is Bayesian. Context similarity is determined by averaging token-to-token correlations, sometimes with assumed probability distributions.
 
-Measuring tokens in SGS.ai is analogous to measuring particles in Quantum Mechanics. HLLSet intersection can narrow the context of a token of interest. However, even when an intersection yields an HLLSet containing the token, the mapping remains ambiguous.
+**SGS.ai:** Similarity between implicit tokens is defined by Bell State Similarity (BSS) between contexts (HLLSets). Direct token matching is not possible; only their contexts can be matched.
+
+### **Experimentation**
+
+Measuring tokens in SGS.ai is analogous to measuring particles in Quantum Mechanics.
+
+HLLSet intersection can narrow the context of a token of interest. However, even when an intersection yields an HLLSet containing the token, the mapping remains ambiguous.
 
 An experiment can be defined by a context of interest (I-HLLSet) and constraints (C-HLLSet) that narrow the I-HLLSet while retaining the token of interest.
 
-- SGS.ai Approach: Moves from "reality given to us in our senses" to narrowing down phenomena.
+- **SGS.ai Approach:** Moves from "reality given to us in our senses" to narrowing down phenomena.
 
-- Modern AI Approach: Moves from an idea about the meaning of a token (particle) to materializing this idea in a rigid definition. In a broader sense, it's a journey from illusion to its materialization.
+- **Modern AI Approach:** Moves from an idea about the meaning of a token (particle) to materializing this idea in a rigid definition. **In a broader sense, it's a journey from illusion to its materialization.**
 
 **Attached files:**
 
