@@ -26,7 +26,8 @@ Token Correlation and Context Similarity:
 
 Measuring tokens in SGS.ai is analogous to measuring particles in Quantum Mechanics.
 
-HLLSet intersection can narrow the context of a token of interest. However, even when an intersection yields an HLLSet containing the token, the mapping remains ambiguous.
+HLLSet intersection can narrow the context of a token of interest. However, even when an intersection yields an HLLSet containing only the token of interest,
+ the mapping remains ambiguous.
 
 An experiment can be defined by a context of interest (I-HLLSet) and constraints (C-HLLSet) that narrow the I-HLLSet while retaining the token of interest.
 
